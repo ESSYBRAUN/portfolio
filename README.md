@@ -2,8 +2,6 @@
 
 > Professional portfolio website for a Software Engineer and ICT Support Specialist seeking internship and entry-level opportunities.
 
-![Portfolio Screenshot](screenshot.png) <!-- Optional: Add a screenshot later -->
-
 ## 🚀 Live Demo
 
 [View the live portfolio](https://ESSYBRAUN.github.io/portfolio/) <!-- Replace with your actual URL -->
